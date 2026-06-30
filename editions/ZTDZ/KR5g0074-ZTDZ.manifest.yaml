@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0074/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0074/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 北帝七元紫庭延生祕訣
+  date: '2015-08-29 02:53:47.280228'
+  source:
+    repository: kanripo
+    path: KR5g0074
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0074_000-ZTDZ.yaml, hash: 'sha256:622dae5eb4dcef19461eccd85632d9de6b69c7cc737e10a4e00a29029e1a5b92'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0074_000-ZTDZ.markers.yaml, hash: 'sha256:cde6d2b27c07c510e948467fb78acb6ddeb3c8a8edc2f8540ce418ee6187d99e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0074_SJB_000-320549b
+    span:
+    - body
+    - 0
+    - 2237
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:54669d70bdb2660aada86921b784a91a8bb9e0264508d0f0edf9837044cec507
